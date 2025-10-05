@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los Vengadores: Personajes y Películas</title>
+    <!-- Carga de Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración para usar la fuente Inter y colores personalizados -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* Fondo oscuro similar al espacio */
+            color: #ffffff;
+        }
+        .avengers-card {
+            box-shadow: 0 10px 15px -3px rgba(185, 28, 28, 0.5), 0 4px 6px -2px rgba(185, 28, 28, 0.05); /* Sombra roja sutil */
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .avengers-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(253, 230, 138, 0.4), 0 10px 10px -5px rgba(253, 230, 138, 0.04); /* Sombra dorada al pasar el ratón */
+        }
+        .timeline-item {
+            border-left: 4px solid #b91c1c; /* Borde rojo de la línea de tiempo */
+        }
+        .timeline-bullet {
+            background-color: #b91c1c;
+            border: 3px solid #fde047;
+        }
+        /* Estilo para los nuevos enlaces activos */
+        .movie-link {
+            color: #fde047; /* Amarillo */
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .movie-link:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <header class="py-10 bg-gray-900 border-b-4 border-red-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl font-extrabold tracking-tight sm:text-6xl text-red-600">
+                LOS VENGADORES
+            </h1>
+            <p class="mt-3 text-xl text-gray-300 sm:mt-4">
+                Guía completa de Personajes y Películas del UCM
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+
+        <!-- Sección de Personajes -->
+        <section id="personajes" class="mb-16">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-10 text-yellow-400">
+                PERSONAJES CLAVE
+            </h2>
+
+            <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+                <!-- Personaje 1: Iron Man -->
+                <div class="avengers-card bg-gray-800 rounded-xl p-6">
+                    <h3 class="text-2xl font-semibold mb-2 text-red-500">Iron Man (Tony Stark)</h3>
+                    <p class="text-sm text-gray-400 mb-4">"Yo soy Iron Man."</p>
+                    <p class="text-gray-300 text-base">
+                        El genio, millonario, playboy y filántropo. **Tony Stark** es la mente detrás de la tecnología más avanzada del equipo. Su armadura de propulsión lo convierte en el principal artillero de los Vengadores.
+                    </p>
+                </div>
+
+                <!-- Personaje 2: Capitán América -->
+                <div class="avengers-card bg-gray-800 rounded-xl p-6">
+                    <h3 class="text-2xl font-semibold mb-2 text-blue-500">Capitán América (Steve Rogers)</h3>
+                    <p class="text-sm text-gray-400 mb-4">"Podría hacer esto todo el día."</p>
+                    <p class="text-gray-300 text-base">
+                        El súper-soldado. **Steve Rogers** es el líder moral del equipo. Armado con su escudo de vibranio, representa la esperanza y la perseverancia, siendo un maestro estratega y combatiente.
+                    </p>
+                </div>
+
+                <!-- Personaje 3: Thor -->
+                <div class="avengers-card bg-gray-800 rounded-xl p-6">
+                    <h3 class="text-2xl font-semibold mb-2 text-yellow-400">Thor (Thor Odinson)</h3>
+                    <p class="text-sm text-gray-400 mb-4">"¡Soy digno!"</p>
+                    <p class="text-gray-300 text-base">
+                        El Dios del Trueno de Asgard. Su inmenso poder y armas como el **Mjölnir** y la **Stormbreaker** lo convierten en el Vengador más fuerte. Protector de los Nueve Reinos.
+                    </p>
+                </div>
+
+                <!-- Personaje 4: Hulk -->
+                <div class="avengers-card bg-gray-800 rounded-xl p-6">
+                    <h3 class="text-2xl font-semibold mb-2 text-green-500">Hulk (Bruce Banner)</h3>
+                    <p class="text-sm text-gray-400 mb-4">"¡Hulk aplasta!"</p>
+                    <p class="text-gray-300 text-base">
+                        El Dr. **Bruce Banner**, un brillante científico con un problema de ira que lo transforma en una criatura de fuerza bruta ilimitada. Es la "bala de cañón" del equipo.
+                    </p>
+                </div>
+
+                <!-- Personaje 5: Viuda Negra -->
+                <div class="avengers-card bg-gray-800 rounded-xl p-6">
+                    <h3 class="text-2xl font-semibold mb-2 text-purple-500">Viuda Negra (Natasha Romanoff)</h3>
+                    <p class="text-sm text-gray-400 mb-4">"Tengo deudas que pagar."</p>
+                    <p class="text-gray-300 text-base">
+                        Maestra espía y asesina de élite. **Natasha Romanoff** aporta habilidades de combate, interrogatorio y planificación táctica cruciales, siendo el corazón y la conciencia del equipo.
+                    </p>
+                </div>
+
+                <!-- Personaje 6: Ojo de Halcón -->
+                <div class="avengers-card bg-gray-800 rounded-xl p-6">
+                    <h3 class="text-2xl font-semibold mb-2 text-gray-400">Ojo de Halcón (Clint Barton)</h3>
+                    <p class="text-sm text-gray-400 mb-4">"El arco y la flecha no fallan."</p>
+                    <p class="text-gray-300 text-base">
+                        El mejor arquero del mundo. **Clint Barton** usa una variedad de flechas personalizadas y es un experto en infiltración y combate, proporcionando soporte a distancia vital.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Sección de Películas -->
+        <section id="peliculas" class="pt-16">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-10 text-red-600">
+                PELÍCULAS ACTIVAS DE LOS VENGADORES
+            </h2>
+            <p class="text-center text-lg text-gray-400 mb-6 max-w-3xl mx-auto">
+                Estas son las entregas principales que narran la formación y las batallas épicas del equipo en el Universo Cinematográfico de Marvel (UCM).
+            </p>
+            <p class="text-center text-md text-yellow-300 mb-12 max-w-3xl mx-auto p-3 bg-gray-800 rounded-lg border border-red-700">
+                **¡Novedad!** Haz clic en el título de la película para buscar información sobre dónde verla.
+            </p>
+
+
+            <!-- Línea de tiempo -->
+            <div class="relative max-w-4xl mx-auto">
+                
+                <!-- Contenedor de la línea de tiempo -->
+                <div class="space-y-12">
+                    
+                    <!-- Película 1 -->
+                    <div class="timeline-item p-4 ml-6 relative">
+                        <div class="timeline-bullet absolute -left-2 top-0 mt-4 h-4 w-4 rounded-full"></div>
+                        <h3 class="text-2xl font-bold mb-1">
+                            <a href="https://www.youtube.com/watch?v=9M0HmBU88hg&list=PLBRbxqwHM5UdqRb_rUrb3azpsBWcoYZ-W&index=3" target="_blank" class="movie-link">
+                                1. Los Vengadores (2012)
+                            </a>
+                        </h3>
+                        <p class="text-gray-300">
+                            La formación inicial del equipo. Iron Man, Capitán América, Thor, Hulk, Viuda Negra y Ojo de Halcón se unen bajo la iniciativa S.H.I.E.L.D. para detener a Loki y su ejército Chitauri en la Batalla de Nueva York.
+                        </p>
+                    </div>
+
+                    <!-- Película 2 -->
+                    <div class="timeline-item p-4 ml-6 relative">
+                        <div class="timeline-bullet absolute -left-2 top-0 mt-4 h-4 w-4 rounded-full"></div>
+                        <h3 class="text-2xl font-bold mb-1">
+                            <a href="https://www.youtube.com/watch?v=PF-y0JIifj8&list=PLRm--rlQJzyU-s2cVMhzCTebOkxhyaUkJ&index=2" target="_blank" class="movie-link">
+                                2. Vengadores: La era de Ultrón (2015)
+                            </a>
+                        </h3>
+                        <p class="text-gray-300">
+                            Tony Stark crea inadvertidamente a Ultrón, una inteligencia artificial desquiciada que busca la extinción humana para lograr la paz mundial. El equipo enfrenta a Ultrón y recluta nuevos miembros como Bruja Escarlata y Visión.
+                        </p>
+                    </div>
+                    
+                    <!-- Película 3 -->
+                    <div class="timeline-item p-4 ml-6 relative">
+                        <div class="timeline-bullet absolute -left-2 top-0 mt-4 h-4 w-4 rounded-full"></div>
+                        <h3 class="text-2xl font-bold mb-1">
+                            <a href="https://www.youtube.com/watch?v=n1qhwqKZ1eY&list=PL1rIkCdUSaHH_U64EWbcGrNFPGC-WpGAF" target="_blank" class="movie-link">
+                                3. Vengadores: Infinity War (2018)
+                            </a>
+                        </h3>
+                        <p class="text-gray-300">
+                            El Titán Loco, Thanos, comienza su misión para recolectar las Gemas del Infinito. Los Vengadores, junto a los Guardianes de la Galaxia, se dividen para intentar detenerlo en el conflicto más devastador hasta la fecha.
+                        </p>
+                    </div>
+
+                    <!-- Película 4 -->
+                    <div class="timeline-item p-4 ml-6 relative">
+                        <div class="timeline-bullet absolute -left-2 top-0 mt-4 h-4 w-4 rounded-full"></div>
+                        <h3 class="text-2xl font-bold mb-1">
+                            <a href="https://www.youtube.com/watch?v=_jwYNi2N2W8&list=PLb30ZjXP9-mu_MJLY-jqI3e7coTjCtHYe&index=2" target="_blank" class="movie-link">
+                                4. Vengadores: Endgame (2019)
+                            </a>
+                        </h3>
+                        <p class="text-gray-300">
+                            Tras el chasquido de Thanos, los héroes restantes se unen en una última y desesperada misión para viajar en el tiempo, recuperar las Gemas y revertir el daño, culminando en la Batalla de la Tierra.
+                        </p>
+                    </div>
+
+                    <!-- Próximas Entregas -->
+                    <div class="mt-16 text-center pt-8 border-t border-gray-700">
+                        <h3 class="text-2xl font-bold text-yellow-400 mb-4">¡Próximas Batallas!</h3>
+                        <ul class="list-disc list-inside text-gray-300 max-w-md mx-auto space-y-2">
+                            <li><a href="https://www.google.com/search?q=Vengadores%3A+The+Kang+Dynasty" target="_blank" class="movie-link font-semibold">Vengadores: The Kang Dynasty</a> (Fecha por anunciar)</li>
+                            <li><a href="https://www.google.com/search?q=Vengadores%3A+Secret+Wars" target="_blank" class="movie-link font-semibold">Vengadores: Secret Wars</a> (Fecha por anunciar)</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+</body>
+</html>
